@@ -1,4 +1,4 @@
-LIST[]
+LIST []
 
 fruits = ["Apple", "Banana", "Mango", "Orange"]
 
