@@ -4,7 +4,6 @@ name = "Jothika"
 age = 21
 department = "CSE"
 percentage = 85.5
-
 print("Name:", name)
 print("Age:", age)
 print("Department:", department)
@@ -15,7 +14,6 @@ ARITHMETIC OPERATOR
 
 a = 10
 b = 3
-
 print("Addition:", a + b)
 print("Subtraction:", a - b)
 print("Multiplication:", a * b)
@@ -29,7 +27,6 @@ COMPARISON OPERATOR
 
 a = 10
 b = 20
-
 print(a == b)
 print(a != b)
 print(a > b)
