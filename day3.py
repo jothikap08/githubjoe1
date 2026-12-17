@@ -1,9 +1,9 @@
 EXCEPTION HANDLING
 
 try:
-    num = int(input("Enter a number: "))
-    result = 100 / num
-    print("Result:", result)
+    num=int(input("Enter a number: "))
+    result=100 / num
+    print("Result:",result)
 except ValueError:
     print("Please enter a valid number")
 except ZeroDivisionError:
@@ -12,13 +12,13 @@ except ZeroDivisionError:
 
 FILE HANDLING
 1. 
-   file = open("sample.txt", "w")
+   file=open("sample.txt", "w")
    file.write("Hello Python!\n")
    file.write("Learning File Handling")
    file.close()
    print("File created successfully")
 2.
-   file = open("sample.txt", "a")
+   file=open("sample.txt", "a")
    file.write("\nWelcome to Python")
    file.close()
    print("Data added successfully")
@@ -26,16 +26,16 @@ FILE HANDLING
 CLASSES AND OBJECT
 class Student:
     def __init__(self, name, age):
-        self.name = name
-        self.age = age
+        self.name=name
+        self.age=age
     def display(self):
-        print("Name:", self.name)
-        print("Age:", self.age)
-s1 = Student("Jothika", 21)
+        print("Name:",self.name)
+        print("Age:",self.age)
+s1 = Student("Jothika",21)
 
 ITERATORS
-numbers = [10, 20, 30, 40]
-my_iterator = iter(numbers)
+numbers = [10,20,30,40]
+my_iterator=iter(numbers)
 print(next(my_iterator))
 print(next(my_iterator))
 print(next(my_iterator))
@@ -48,7 +48,7 @@ def numbers():
     yield 20
     yield 30
     yield 40
-result = numbers()
+result=numbers()
 print(next(result))
 print(next(result))
 print(next(result))
